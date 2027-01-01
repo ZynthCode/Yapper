@@ -12,7 +12,7 @@ A [Vintage Story](https://www.vintagestory.at/) mod that adds 16 animal sound ef
 
 ## Requirements
 
-- Vintage Story 1.21.0+
+- Vintage Story 1.22.0+
 
 ## Installation
 

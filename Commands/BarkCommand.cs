@@ -18,7 +18,7 @@ public class BarkCommand : ISfxCommand
     {
         ["adult"] =
         [
-            new(new AssetLocation("sounds/creature/wolf/attack"), 1500),
+            new(new AssetLocation("sounds/creature/wolf/attack1"), 1500),
         ],
         ["pup"] =
         [

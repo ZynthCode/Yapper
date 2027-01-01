@@ -15,8 +15,8 @@ public class BugleCommand : ISfxCommand
 
     private static readonly SfxSound[] _sounds =
     [
-        new(new AssetLocation("sounds/creature/hooved/large/elk/bugle1"), 3000),
-        new(new AssetLocation("sounds/creature/hooved/large/elk/bugle2"), 2200),
+        new(new AssetLocation("sounds/creature/animal/mammal/hooved/deer/elk-bugle1"), 3000),
+        new(new AssetLocation("sounds/creature/animal/mammal/hooved/deer/elk-bugle2"), 2200),
     ];
 
     public SfxSound[] GetSounds(string? variant) => _sounds;

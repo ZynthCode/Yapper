@@ -23,7 +23,7 @@ public class GrowlCommand : ISfxCommand
         ],
         ["wolf"] =
         [
-            new(new AssetLocation("sounds/creature/wolf/growl"), 2600),
+            new(new AssetLocation("sounds/creature/wolf/growl1"), 2600),
         ],
         ["fox"] =
         [

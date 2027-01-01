@@ -16,8 +16,8 @@ public class BellowCommand : ISfxCommand
 
     private static readonly SfxSound[] _elk =
     [
-        new(new AssetLocation("sounds/creature/hooved/large/elk/bellow1"), 3000),
-        new(new AssetLocation("sounds/creature/hooved/large/elk/bellow2"), 2500),
+        new(new AssetLocation("sounds/creature/animal/mammal/hooved/deer/elk-bellow1"), 3000),
+        new(new AssetLocation("sounds/creature/animal/mammal/hooved/deer/elk-bellow2"), 2500),
     ];
 
     private static readonly SfxSound[] _redstag =
